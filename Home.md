@@ -2,7 +2,7 @@
 <p><i>A NIA STEM Club Mobile App for who we are and what we do<\i></p>
 
 <h2><b>Inspiration</b></h2>
-<p>It was suggested that the board work on a collaborative project that we feel that will be beneficial for the members
+<p>It was suggested that the board work on a collaborative project that we feel would be beneficial for the members
 to learn/develop a needed, but fun, skill-set. The decision was made to create a Mobile App as it will be a good opportunity to build something as team and provide potential content to teach in workshops and/or "class" sessions. 
 This project can be grown incrementally as time progresses and the team gets more & more comfortable with development.</p>
 
