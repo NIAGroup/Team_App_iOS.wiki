@@ -20,12 +20,14 @@ This project can be grown incrementally as time progresses and the team gets mor
       </ul>
   </li>
   <li>Below are some screenshots of the AfroTech 2019 App for a benchmark</li>
-![](https://github.com/NIAGroup/Team_App_iOS/blob/master/Screenshot_20191216-214759_AfroTech.jpg)
-![](https://github.com/NIAGroup/Team_App_iOS/blob/master/Screenshot_20191216-214807_AfroTech.jpg)
-![](https://github.com/NIAGroup/Team_App_iOS/blob/master/Screenshot_20191216-214815_AfroTech.jpg)
-![](https://github.com/NIAGroup/Team_App_iOS/blob/master/Screenshot_20191216-214836_AfroTech.jpg)
-
+[[https://github.com/NIAGroup/Team_App_iOS/blob/master/Screenshot_20191216-214759_AfroTech.jpg]]
+[[https://github.com/NIAGroup/Team_App_iOS/blob/master/Screenshot_20191216-214807_AfroTech.jpg]]
+[[https://github.com/NIAGroup/Team_App_iOS/blob/master/Screenshot_20191216-214815_AfroTech.jpg]]
+[[https://github.com/NIAGroup/Team_App_iOS/blob/master/Screenshot_20191216-214836_AfroTech.jpg]]
+[[https://github.com/NIAGroup/Team_App_iOS/blob/master/Screenshot_20191216-214836_AfroTech.jpg]]
+[[https://github.com/NIAGroup/Team_App_iOS/blob/master/Screenshot_20191216-214921_AfroTech.jpg]]
 </ul>
+
 
 <h2>Our Features - <i> Based on previous NIA Board Meetings<\i>/h2>
 <ul style="list-style-type:circle;">
